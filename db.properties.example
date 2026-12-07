@@ -1,0 +1,6 @@
+# Credenciales locales de PostgreSQL (no compartir)
+db.host=localhost
+db.port=5432
+db.name=canchas_db
+db.user=postgres
+db.password=CAMBIE_ESTA_CLAVE
